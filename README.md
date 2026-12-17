@@ -13,7 +13,7 @@ Not a real financial service and not financial advice. All data is simulated.
 | Shanoor Zaman | FA23-BAF-100 |
 
 ## Live app
-LIVE_LINK_PENDING
+https://saath-fintech.streamlit.app
 
 ## The idea
 Saath turns the traditional Pakistani *committee* (ROSCA / BC) into a safe digital product.
